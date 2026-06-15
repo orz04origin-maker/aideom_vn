@@ -1,0 +1,36 @@
+[6.4.1] TOPSIS — TRỌNG SỐ CHUYÊN GIA w = [0.1, 0.1, 0.15, 0.2, 0.15, 0.15, 0.05, 0.1]
+  1. Đông Nam Bộ                  C* = 0.9402  (S+=0.0103, S-=0.1625)
+  2. ĐB sông Hồng                 C* = 0.8981  (S+=0.0177, S-=0.1565)
+  3. BTB & DH miền Trung          C* = 0.3597  (S+=0.1093, S-=0.0614)
+  4. ĐB sông Cửu Long             C* = 0.1710  (S+=0.1442, S-=0.0298)
+  5. TD&MN phía Bắc               C* = 0.0993  (S+=0.1542, S-=0.0170)
+  6. Tây Nguyên                   C* = 0.0312  (S+=0.1668, S-=0.0054)
+
+[6.4.2] TRỌNG SỐ ENTROPY (khách quan): GRDP/người=0.129, FDI=0.146, Digital Index=0.109, AI Readiness=0.133, LĐ đào tạo=0.137, R&D/GRDP=0.175, Internet=0.095, Gini=0.077
+  1. Đông Nam Bộ                  C* = 0.9281  (so với chuyên gia: 0 bậc)
+  2. ĐB sông Hồng                 C* = 0.9203  (so với chuyên gia: 0 bậc)
+  3. BTB & DH miền Trung          C* = 0.3437  (so với chuyên gia: 0 bậc)
+  4. ĐB sông Cửu Long             C* = 0.1409  (so với chuyên gia: 0 bậc)
+  5. TD&MN phía Bắc               C* = 0.1037  (so với chuyên gia: 0 bậc)
+  6. Tây Nguyên                   C* = 0.0359  (so với chuyên gia: 0 bậc)
+  Thứ hạng KHÔNG đổi giữa hai phương pháp; vùng có điểm C* thay đổi mạnh nhất là ĐB sông Cửu Long (Δ=-0.030) do Entropy dồn trọng số vào tiêu chí phân tán mạnh (R&D w=0.17, FDI w=0.15).
+
+[6.4.3] ĐỘ NHẠY THEO w_AI (các trọng số khác co giãn tỷ lệ để tổng = 1)
+  w_AI=0.10: top-3 = ['Đông Nam Bộ', 'ĐB sông Hồng', 'BTB & DH miền Trung']
+  w_AI=0.15: top-3 = ['Đông Nam Bộ', 'ĐB sông Hồng', 'BTB & DH miền Trung']
+  w_AI=0.20: top-3 = ['Đông Nam Bộ', 'ĐB sông Hồng', 'BTB & DH miền Trung']
+  w_AI=0.25: top-3 = ['Đông Nam Bộ', 'ĐB sông Hồng', 'BTB & DH miền Trung']
+  w_AI=0.30: top-3 = ['Đông Nam Bộ', 'ĐB sông Hồng', 'BTB & DH miền Trung']
+  w_AI=0.35: top-3 = ['Đông Nam Bộ', 'ĐB sông Hồng', 'BTB & DH miền Trung']
+  w_AI=0.40: top-3 = ['Đông Nam Bộ', 'ĐB sông Hồng', 'BTB & DH miền Trung']
+  => Top-3 ỔN ĐỊNH tuyệt đối trên toàn dải w_AI 0,10-0,40.
+
+[6.4.4] AHP — trọng số từ ma trận so sánh cặp (CR = 0.005 < 0,10: NHẤT QUÁN)
+  w_AHP = GRDP/người=0.088, FDI=0.088, Digital Index=0.151, AI Readiness=0.215, LĐ đào tạo=0.156, R&D/GRDP=0.156, Internet=0.049, Gini=0.098
+  1. Đông Nam Bộ                  C* = 0.9414
+  2. ĐB sông Hồng                 C* = 0.8947
+  3. BTB & DH miền Trung          C* = 0.3594
+  4. ĐB sông Cửu Long             C* = 0.1733
+  5. TD&MN phía Bắc               C* = 0.0972
+  6. Tây Nguyên                   C* = 0.0287
+  Ba phương pháp (chuyên gia / Entropy / AHP) đều thống nhất nhóm dẫn đầu: ĐNB và ĐBSH.

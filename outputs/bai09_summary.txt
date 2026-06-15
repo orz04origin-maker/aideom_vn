@@ -1,0 +1,39 @@
+[9.4.1] BÀI TOÁN GỐC — LP nghiệm góc
+  Trạng thái optimal; Tổng NetJob = 1,650,000 việc làm = 1.65 triệu
+  Ngành              x_AI (tỷ)   x_H (tỷ)   NetJob (nghìn việc)
+  Nông-Lâm-TS                0          0          0.0
+  CN chế biến CT             0          0          0.0
+  Xây dựng                   0          0          0.0
+  Bán buôn-bán lẻ            0          0          0.0
+  Tài chính-NH               0          0          0.0
+  Logistics-VT               0          0          0.0
+  CNTT-TT                    0          0          0.0
+  Giáo dục-ĐT                0     30,000      1,650.0
+  Nhận xét: LP dồn TOÀN BỘ 30.000 tỷ vào x_H ngành Giáo dục-ĐT (b1=55 việc/tỷ cao nhất)
+  — nghiệm góc kinh điển, đúng về toán nhưng phi thực tế về năng lực hấp thụ.
+
+[9.4.1b] BIẾN THỂ CÓ TRẦN HẤP THỤ x_AI+x_H ≤ 1.500 tỷ × L_i (thực tế hơn)
+  Tổng NetJob = 1,321,072 việc = 1.32 triệu
+  Ngành              x_AI (tỷ)   x_H (tỷ)   NetJob (nghìn)  Displaced (nghìn)
+  Nông-Lâm-TS                0     19,800       891.0           0.0
+  CN chế biến CT             0          0         0.0           0.0
+  Xây dựng                   0      6,045       211.6           0.0
+  Bán buôn-bán lẻ            0          0         0.0           0.0
+  Tài chính-NH               0          0         0.0           0.0
+  Logistics-VT               0          0         0.0           0.0
+  CNTT-TT                  674        256        41.1           6.1
+  Giáo dục-ĐT                0      3,225       177.4           0.0
+
+[9.4.2] NGƯỠNG ĐÀO TẠO LẠI TỐI THIỂU — CN CHẾ BIẾN CHẾ TẠO
+  NetJob2 = (a1 − c1·risk)·x_AI + b1·x_H = (32.5 − 62.4×0.42)·x_AI + 28.0·x_H
+          = +6.29·x_AI + 28.0·x_H ≥ 0 với MỌI x_AI, x_H ≥ 0
+  => Việc làm ròng của ngành 2 LUÔN dương (hệ số tạo việc 32,5 > hệ số mất 26,2).
+  Ràng buộc THỰC SỰ trói buộc là năng lực đào tạo lại: Displaced ≤ RetrainCap
+  ⟺ 62.4×0.42·x_AI ≤ 32.0·x_H ⟺ x_H ≥ 0.819·x_AI.
+  Ví dụ x_AI = 5.000 tỷ thì cần x_H ≥ 4,095 tỷ cho riêng ngành này.
+  Đây chính là 'tốc độ tự động hóa không vượt quá năng lực đào tạo lại' (Mục 10).
+
+[9.4.4] THÊM RÀNG BUỘC Displaced_i ≤ 5%·L_i: trạng thái optimal
+  Tổng NetJob = 1,321,072 (+0 so với 9.4.1b)
+  Ràng buộc 5% tương đương trần x_AI: CN chế biến 21,940 tỷ; Tài chính-NH 729 tỷ —
+  với ngân sách 30.000 tỷ thì các trần này KHÔNG trói buộc => bài toán vẫn khả thi, nghiệm không đổi đáng kể.

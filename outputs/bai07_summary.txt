@@ -1,0 +1,18 @@
+[7.4.1] NSGA-II pop=100, gen=200, seed=42 -> 100 nghiệm Pareto khả thi
+  GDP gain : 43,561 – 49,133 tỷ VND
+  MAD vùng : 1,443 – 2,452 tỷ
+  Phát thải: 895 – 4,350 (đv CO2 quy ước)
+  Rủi ro   : -5,424 – -1,646
+
+[7.4.3] NGHIỆM THỎA HIỆP THEO TOPSIS (w = 0,40/0,25/0,20/0,15)
+  Thỏa hiệp TOPSIS: GDP=45,310; MAD=1,654; Emis=1,170; Risk=-4,425
+    Phân bổ (I/D/AI/H, tỷ): TD&MN phía B 57/8,925/1/65; ĐB sông Hồng 91/1,600/691/3,995; BTB & DH miề 467/452/897/4,182; Tây Nguyên 12/11,892/0/66; Đông Nam Bộ 23/0/48/6,832; ĐB sông Cửu  21/4,874/11/2,967
+
+  Tăng trưởng cao nhất: GDP=49,133; MAD=2,364; Emis=3,156; Risk=-3,012
+    Phân bổ (I/D/AI/H, tỷ): TD&MN phía B 100/8,912/1/2,770; ĐB sông Hồng 281/916/3,688/1,055; BTB & DH miề 996/435/582/3,517; Tây Nguyên 6/11,892/1/69; Đông Nam Bộ 6/0/222/6,335; ĐB sông Cửu  61/4,419/15/3,697
+  Công bằng nhất (MAD min): GDP=47,089; MAD=1,443; Emis=2,582; Risk=-3,756
+    Phân bổ (I/D/AI/H, tỷ): TD&MN phía B 64/8,907/2/24; ĐB sông Hồng 328/830/1,117/3,842; BTB & DH miề 950/452/2,306/4,229; Tây Nguyên 11/11,893/1/68; Đông Nam Bộ 10/0/282/6,818; ĐB sông Cửu  20/4,520/11/3,242
+
+[7.4.4] CHI PHÍ CƠ HỘI: nghiệm tăng-trưởng-tối-đa so với nghiệm thỏa hiệp:
+  GDP +8.4% nhưng MAD (bất bình đẳng) +42.9%, phát thải +169.8%, rủi ro an ninh +1,413 điểm.
+  => Tăng trưởng thêm phải 'mua' bằng tập trung vốn vào ĐNB/ĐBSH (AI hệ số 1,55/1,40) — đúng cơ chế đánh đổi tăng trưởng – bao trùm – môi trường của Mục 8.2.

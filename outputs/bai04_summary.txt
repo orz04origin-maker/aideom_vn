@@ -1,0 +1,20 @@
+BÀI 4 — KẾT QUẢ CHÍNH
+λ=0,70: yêu cầu D_r + γx_D,r ≥ 0,70·max ≥ 0,70·82 = 57.4 với mọi vùng.
+  Tây Nguyên tối đa đạt 32 + 0,002·12.000 = 56.0 < 57.4 (trần vùng C3) => mô hình VÔ NGHIỆM về mặt toán học (solver: Infeasible).
+=> Xử lý: (i) giải với λ=0,68 (nới tối thiểu); hoặc (ii) nâng trần Tây Nguyên lên 12.700 tỷ.
+
+[λ=0,68] PuLP/CBC: Z* = 54,192.0 tỷ VND (Optimal); CVXPY: Z* = 54,192.0 (chênh 0.00 ~ 0, hai solver TRÙNG nhau)
+Phân bổ tối ưu (tỷ VND):
+       I        D      AI       H
+NMM  0.0   8880.0     0.0  3120.0
+RRD  0.0      0.0  5000.0     0.0
+NCC  0.0    380.0     0.0  4620.0
+CH   0.0  11880.0     0.0   120.0
+SE   0.0      0.0  7980.0     0.0
+MD   0.0   3880.0     0.0  4140.0
+Tổng theo vùng: [12000.0, 5000.0, 5000.0, 12000.0, 7980.0, 8020.0]
+Chỉ số số hóa sau đầu tư D_r + γx_D: [55.8, 78.0, 55.8, 55.8, 82.0, 55.8] (yêu cầu ≥ 0.68·max)
+
+[Không C5] Z* = 68,750.0 tỷ; phân bổ dồn về: SE-AI=12,000, RRD-AI=12,000
+CHI PHÍ CÔNG BẰNG = Z0 - Z1 = 14,558.0 tỷ VND GDP gain (21.2% của Z không ràng buộc)
+Đường Z*(λ): {np.float64(0.5): np.float64(65375.0), np.float64(0.52): np.float64(64514.0), np.float64(0.54): np.float64(63653.0), np.float64(0.56): np.float64(62792.0), np.float64(0.58): np.float64(61931.0), np.float64(0.6): np.float64(60760.0), np.float64(0.62): np.float64(59365.0), np.float64(0.64): np.float64(57930.0), np.float64(0.66): np.float64(56309.0), np.float64(0.68): np.float64(54192.0)}

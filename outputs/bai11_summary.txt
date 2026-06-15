@@ -1,0 +1,36 @@
+[11.3.2] Q-learning: α=0.1, γ=0.95, ε: 1,0 → 0,05 (tuyến tính tới ep 10,000), 20,000 episodes; khởi đầu hỗn hợp 50% VN-2026 / 50% exploring starts
+  Độ phủ trạng thái: 100% trong 81 trạng thái được thăm (nhờ exploring starts miền rộng); phần thưởng TB 500 ep cuối: -0.012
+
+[11.3.3] CHÍNH SÁCH π*(s) = argmax Q(s,·) TẠI 5 TRẠNG THÁI:
+  (1, 1, 0, 1)   VN 2026 thực tế (g TB, D TB, AI thấp, U TB)    -> a4 Bao trùm
+    Q(s,·): a0=-0.47, a1=-0.53, a2=-0.33, a3=-0.64, a4=-0.19
+  (0, 0, 0, 2)   Suy giảm (g thấp, D thấp, AI thấp, U cao)      -> a4 Bao trùm
+    Q(s,·): a0=+0.02, a1=-0.03, a2=+0.05, a3=+0.04, a4=+0.29
+  (2, 2, 2, 0)   Bùng nổ (g cao, D cao, AI cao, U thấp)         -> a1 Cân bằng
+    Q(s,·): a0=-3.22, a1=-3.03, a2=-3.30, a3=-3.26, a4=-3.16
+  (1, 2, 1, 1)   Số hóa tốt nhưng AI trung bình                 -> a4 Bao trùm
+    Q(s,·): a0=-1.87, a1=-1.87, a2=-1.81, a3=-1.84, a4=-1.27
+  (0, 1, 2, 2)   AI cao nhưng tăng trưởng thấp, U cao           -> a4 Bao trùm
+    Q(s,·): a0=-2.20, a1=-2.24, a2=-2.28, a3=-2.42, a4=-2.02
+
+[11.3.4] PHẦN THƯỞNG TÍCH LŨY TB ± SD (300 episodes, seed cố định, xuất phát VN-2026):
+  π* (Q-learning)        +0.456 ± 0.362
+  Luôn a0 Truyền thống   -1.136 ± 0.346
+  Luôn a1 Cân bằng       -0.112 ± 0.365
+  Luôn a2 Số hóa nhanh   +0.166 ± 0.377
+  Luôn a3 AI dẫn dắt     -1.770 ± 0.384
+  Luôn a4 Bao trùm       +0.322 ± 0.335
+  Ngẫu nhiên             -0.295 ± 0.460
+  => π* vượt chính sách cố định tốt nhất (Luôn a4 Bao trùm) +0.134 điểm phúc lợi/episode.
+
+  Tần suất hành động trong π* (trên trạng thái đã thăm): a0 Truyền thống: 10, a1 Cân bằng: 7, a2 Số hóa nhanh: 10, a3 AI dẫn dắt: 1, a4 Bao trùm: 53
+
+[11.3.5] DQN (mở rộng — chạy trên Colab có GPU, không chạy ở đây):
+  from stable_baselines3 import DQN
+  model = DQN('MlpPolicy', VietnamEconomyEnv(randomize_init=True),
+              policy_kwargs=dict(net_arch=[64, 64]), learning_rate=1e-3,
+              buffer_size=50_000, exploration_fraction=0.5, seed=42)
+  model.learn(total_timesteps=200_000)
+  Kỳ vọng: với không gian 81 trạng thái rời rạc, DQN KHÔNG vượt tabular đáng kể
+  (tabular đã hội tụ về tối ưu trong MDP nhỏ); DQN chỉ có lợi khi chuyển sang
+  trạng thái liên tục (bỏ rời rạc hóa) hoặc thêm chiều trạng thái.

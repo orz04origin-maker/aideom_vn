@@ -1,0 +1,28 @@
+
+========== V1 — ĐÚNG ĐẶC TẢ ĐỀ BÀI ==========
+[10.5.1] First-stage SP : x = I=0, D=0, AI=65,000, H=0;  SP = 98,575.00
+[10.5.2] First-stage EV : x = I=0, D=0, AI=65,000, H=0;  EV = 97,675.00; EEV = 98,575.00
+[10.5.3] WS theo kịch bản: s1=101,500, s2=97,750, s3=96,250, s4=97,750;  E[WS] = 98,575.00
+          VSS = SP − EEV = 0.00;  EVPI = E[WS] − SP = 0.00
+  GIẢI THÍCH VSS = EVPI = 0: (i) mục tiêu tuyến tính trung lập rủi ro;
+  (ii) lợi ích first-stage β'x KHÔNG phụ thuộc kịch bản; (iii) recourse y^s
+  hoàn toàn thích nghi và ràng buộc liên kết y_AI ≤ 0,5x_H không trói tại tối ưu
+  (x* dồn hết vào AI, mọi kịch bản đều chỉnh y vào hạng mục tốt nhất còn lại).
+  => Khi không có cơ chế nào 'thưởng' cho phòng ngừa, lời giải tất định = lời giải
+  ngẫu nhiên. Đây là lý do V2 thêm nhu cầu đào tạo lại req_s (cao trong khủng hoảng)
+  với phạt thiếu hụt 6,0 — mô phỏng chi phí xã hội khi cú sốc xảy ra mà năng lực
+  đào tạo lại không có sẵn (logic 'nhân lực số = hàng hóa bảo hiểm', Mục 10).
+
+========== V2 — BỔ SUNG NHU CẦU ĐÀO TẠO LẠI THEO KỊCH BẢN ==========
+[10.5.1] First-stage SP : x = I=0, D=0, AI=52,000, H=13,000;  SP = 95,341.25
+[10.5.2] First-stage EV : x = I=0, D=0, AI=65,000, H=0;  EV = 96,051.62; EEV = 93,362.50
+[10.5.3] WS theo kịch bản: s1=121,000, s2=97,000, s3=80,000, s4=88,000;  E[WS] = 100,350.00
+          VSS = SP − EEV = 1,978.75;  EVPI = E[WS] − SP = 5,008.75
+  Ý NGHĨA: SP chuyển 13,000 tỷ sang H ngay từ giai đoạn 1 (EV chỉ 0);
+  VSS = 1,978.75 tỷ GDP = lợi ích THUẦN của việc ra quyết định có xét xác suất;
+  EVPI = 5,008.75 tỷ = mức tối đa đáng chi cho hệ thống dự báo hoàn hảo.
+
+[10.5.4] ROBUST MIN-MAX-REGRET (trên V2): x = I=0, D=0, AI=28,095, H=36,905; max-regret θ* = 15,452.38 tỷ
+  So với SP (x_H=13,000): robust đẩy x_H lên 36,905 tỷ —
+  nhà hoạch định cực-thận-trọng mua nhiều 'bảo hiểm nhân lực' hơn nữa, chấp nhận
+  hy sinh giá trị kỳ vọng để khống chế kịch bản xấu nhất (tiêu chí Savage).

@@ -1,0 +1,65 @@
+[5.4.1] NGÂN SÁCH 80.000 TỶ — kết quả gốc
+  Trạng thái: Optimal
+   P2  TT dữ liệu QG phía Nam       C=11,500 B=20,800 B/C=1.81
+   P5  Cổng DVC QG v3               C= 3,200 B= 6,800 B/C=2.12
+   P7  Giáo dục số K-12             C= 6,500 B=12,200 B/C=1.88
+   P8  TT AI QG + supercomputing    C=15,000 B=28,500 B/C=1.90
+   P9  Sandbox fintech              C= 2,500 B= 5,800 B/C=2.32
+   P10 Logistics thông minh         C= 7,200 B=13,800 B/C=1.92
+   P12 Đào tạo 50k kỹ sư AI/BD      C= 8,500 B=16,200 B/C=1.91
+   P14 An ninh mạng QG (SOC)        C= 3,800 B= 7,500 B/C=1.97
+   P15 Open Data QG                 C= 1,500 B= 3,800 B/C=2.53
+  Số dự án: 9; Tổng chi phí = 59,700 (năm1-2: 39,800); Tổng lợi ích = 115,400; Z* = 115,400.0
+  NPV biên Z*/chi phí = 1.933
+
+[5.4.2] NGÂN SÁCH 100.000 TỶ
+  Trạng thái: Optimal
+   P2  TT dữ liệu QG phía Nam       C=11,500 B=20,800 B/C=1.81
+   P5  Cổng DVC QG v3               C= 3,200 B= 6,800 B/C=2.12
+   P7  Giáo dục số K-12             C= 6,500 B=12,200 B/C=1.88
+   P8  TT AI QG + supercomputing    C=15,000 B=28,500 B/C=1.90
+   P9  Sandbox fintech              C= 2,500 B= 5,800 B/C=2.32
+   P10 Logistics thông minh         C= 7,200 B=13,800 B/C=1.92
+   P12 Đào tạo 50k kỹ sư AI/BD      C= 8,500 B=16,200 B/C=1.91
+   P14 An ninh mạng QG (SOC)        C= 3,800 B= 7,500 B/C=1.97
+   P15 Open Data QG                 C= 1,500 B= 3,800 B/C=2.53
+  Số dự án: 9; Tổng chi phí = 59,700 (năm1-2: 39,800); Tổng lợi ích = 115,400; Z* = 115,400.0
+  NPV biên Z*/chi phí = 1.933
+  Thêm: []; Bỏ: []
+  Lưu ý: ràng buộc năm 1-2 (≤40.000 tỷ) trở thành nút thắt chính khi tổng ngân sách được nới.
+
+[5.4.3] BẮT BUỘC CẢ P1 VÀ P2: VÔ NGHIỆM với ràng buộc loại trừ C3 (y1+y2≤1).
+  Mâu thuẫn logic: C3 nói 'chỉ một trung tâm dữ liệu', Quốc hội nói 'cả hai'.
+  => Phải GỠ C3 (thay đổi thiết kế chính sách) rồi giải lại:
+  Trạng thái: Optimal
+   P1  TT dữ liệu QG Hòa Lạc        C=12,000 B=21,500 B/C=1.79
+   P2  TT dữ liệu QG phía Nam       C=11,500 B=20,800 B/C=1.81
+   P4  VNeID 2.0                    C= 4,500 B= 9,200 B/C=2.04
+   P8  TT AI QG + supercomputing    C=15,000 B=28,500 B/C=1.90
+   P9  Sandbox fintech              C= 2,500 B= 5,800 B/C=2.32
+   P12 Đào tạo 50k kỹ sư AI/BD      C= 8,500 B=16,200 B/C=1.91
+   P14 An ninh mạng QG (SOC)        C= 3,800 B= 7,500 B/C=1.97
+   P15 Open Data QG                 C= 1,500 B= 3,800 B/C=2.53
+  Số dự án: 8; Tổng chi phí = 59,300 (năm1-2: 39,800); Tổng lợi ích = 113,300; Z* = 113,300.0
+  NPV biên Z*/chi phí = 1.911
+  So với gốc: Z* 115,400 -> 113,300 (Δ = -2,100); redundancy 2 trung tâm dữ liệu chiếm 23,500 tỷ chi phí.
+
+[5.4.4] TỐI ĐA HÓA LỢI ÍCH KỲ VỌNG E[Z]=Σ p_i·B_i·y_i
+  p: hạ tầng 0,85; chính phủ số 0,75; AI/bán dẫn 0,65; còn lại 0,80
+  Trạng thái: Optimal
+   P2  TT dữ liệu QG phía Nam       C=11,500 B=20,800 B/C=1.81
+   P3  5G toàn quốc                 C=18,000 B=32,500 B/C=1.81
+   P5  Cổng DVC QG v3               C= 3,200 B= 6,800 B/C=2.12
+   P6  Y tế số QG                   C= 5,800 B=11,400 B/C=1.97
+   P7  Giáo dục số K-12             C= 6,500 B=12,200 B/C=1.88
+   P12 Đào tạo 50k kỹ sư AI/BD      C= 8,500 B=16,200 B/C=1.91
+   P14 An ninh mạng QG (SOC)        C= 3,800 B= 7,500 B/C=1.97
+   P15 Open Data QG                 C= 1,500 B= 3,800 B/C=2.53
+  Số dự án: 8; Tổng chi phí = 58,800 (năm1-2: 40,000); Tổng lợi ích = 111,200; Z* = 91,285.0
+  NPV biên Z*/chi phí = 1.552; E[B] = 91,285
+  Thay đổi so với 5.4.1: thêm ['P3', 'P6'], bỏ ['P8', 'P9', 'P10']
+  Nhận xét: rủi ro tiến độ làm giảm sức hấp dẫn tương đối của các siêu dự án AI/bán dẫn (p=0,65).
+
+[Ghi chú 5.5a] P15 Open Data (B/C=2.53, cao nhất danh mục) ĐƯỢC chọn ở phương án gốc.
+  Với knapsack có ràng buộc số lượng 7≤Σy≤11, dự án nhỏ B/C cao thường được giữ; nếu bị loại,
+  nguyên nhân là trần 11 dự án khiến mỗi 'suất' nên dành cho dự án có B tuyệt đối lớn.

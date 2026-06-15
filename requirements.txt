@@ -1,0 +1,13 @@
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.8
+pulp>=2.7
+cvxpy>=1.4
+pymoo>=0.6
+pyomo>=6.7
+highspy>=1.7
+gymnasium>=0.29
+plotly>=5.18
+streamlit>=1.30
+pytest>=8.0

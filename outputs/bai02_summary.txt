@@ -1,0 +1,13 @@
+BÀI 2 — KẾT QUẢ CHÍNH
+scipy.linprog : x* = [25.0, 15.0, 20.0, 40.0], Z* = 112.25 nghìn tỷ
+PuLP/CBC      : x* = [25.0, 15.0, 20.0, 40.0], Z* = 112.25 (Optimal)
+Giá đối ngẫu (shadow price):
+  NganSach              : 1.3500
+  MinHaTang             : -0.5000
+  MinAI                 : -0.1500
+  MinNhanLuc            : -0.4000
+  MinRD                 : -0.0000
+  CongNgheChienLuoc     : -0.0000
+Độ nhạy: Z*(100)=112.25, Z*(120)=139.25, Z*(140)=166.25
+  -> mỗi 1 nghìn tỷ thêm vào ngân sách làm GDP kỳ vọng tăng 1.35 nghìn tỷ (chảy hết vào R&D).
+Biến thể x3>=30: Optimal, x* = [25.0, 15.0, 30.0, 30.0], Z* = 108.25 (giảm 4.00 so với cơ sở)

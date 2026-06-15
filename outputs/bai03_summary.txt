@@ -1,0 +1,39 @@
+BÀI 3 — KẾT QUẢ CHÍNH
+Ma trận chuẩn hóa (đã đảo dấu Risk):
+                     Growth  Productivity  Spillover  Export  Employment  AIReadiness   Risk
+Nông-Lâm-Thủy sản     0.402         0.000      0.081   0.139       1.000        0.000  1.000
+CN chế biến chế tạo   0.974         0.116      0.774   1.000       0.868        0.548  0.351
+Xây dựng              0.777         0.055      0.194   0.009       0.349        0.068  0.811
+Khai khoáng           0.000         1.000      0.000   0.028       0.000        0.205  0.000
+Bán buôn-bán lẻ       0.746         0.035      0.403   0.019       0.581        0.452  0.459
+Tài chính-Ngân hàng   0.769         0.816      0.887   0.004       0.019        0.781  0.081
+Logistics-Vận tải     1.000         0.184      0.677   0.011       0.128        0.370  0.541
+CNTT-Truyền thông     0.813         0.516      1.000   0.612       0.025        1.000  0.730
+Giáo dục-Đào tạo      0.685         0.087      0.565   0.000       0.143        0.315  0.892
+Y tế                  0.723         0.282      0.484   0.000       0.035        0.411  1.000
+
+Xếp hạng Priority (trọng số mặc định):
+     sector_name_vi  Priority
+  CNTT-Truyền thông     0.653
+CN chế biến chế tạo     0.567
+Tài chính-Ngân hàng     0.436
+               Y tế     0.333
+  Logistics-Vận tải     0.333
+   Giáo dục-Đào tạo     0.290
+    Bán buôn-bán lẻ     0.268
+  Nông-Lâm-Thủy sản     0.197
+           Xây dựng     0.185
+        Khai khoáng     0.045
+
+Độ nhạy a6 (AI readiness), top-3 theo từng mức:
+  a6=0.05: top-3 = CN chế biến chế tạo, Tài chính-Ngân hàng, CNTT-Truyền thông
+  a6=0.1: top-3 = CN chế biến chế tạo, Tài chính-Ngân hàng, CNTT-Truyền thông
+  a6=0.15: top-3 = CN chế biến chế tạo, Tài chính-Ngân hàng, CNTT-Truyền thông
+  a6=0.2: top-3 = CN chế biến chế tạo, Tài chính-Ngân hàng, CNTT-Truyền thông
+  a6=0.25: top-3 = CN chế biến chế tạo, Tài chính-Ngân hàng, CNTT-Truyền thông
+  a6=0.3: top-3 = CN chế biến chế tạo, Tài chính-Ngân hàng, CNTT-Truyền thông
+  a6=0.35: top-3 = CN chế biến chế tạo, Tài chính-Ngân hàng, CNTT-Truyền thông
+  a6=0.4: top-3 = CN chế biến chế tạo, Tài chính-Ngân hàng, CNTT-Truyền thông
+
+Định hướng TĂNG TRƯỞNG top-3: CNTT-Truyền thông, CN chế biến chế tạo, Tài chính-Ngân hàng  (điểm: [0.666, 0.637, 0.517])
+Định hướng BAO TRÙM    top-3: CN chế biến chế tạo, CNTT-Truyền thông, Nông-Lâm-Thủy sản  (điểm: [0.565, 0.455, 0.367])

@@ -1,0 +1,14 @@
+BÀI 1 — KẾT QUẢ CHÍNH
+TFP A_t: [27.747, 28.764, 30.35, 30.975, 32.917, 34.914]  -> tăng bình quân 4.70%/năm (xu hướng TĂNG)
+A trung bình = 30.944; MAPE = 6.42%
+Phân rã tăng trưởng 2020–2025 (tổng 9.36%/năm):
+               Đóng góp (điểm %/năm)  Tỷ trọng trong tăng trưởng (%)
+Vốn K                           2.98                           31.78
+Lao động L                     -0.03                           -0.34
+Số hóa D                        0.97                           10.37
+AI                              0.58                            6.24
+Nhân lực số H                   0.27                            2.87
+TFP (phần dư)                   4.60                           49.08
+Dự báo 2030 (D=30, AI=100, H=35, K&L +6%/năm, TFP +1,2%/năm):
+  Y_2030 = 18,262 nghìn tỷ VND (~731 tỷ USD theo tỷ giá 2025), g bình quân 7.29%/năm
+  Biến thể L +1%/năm: Y_2030 = 16,500 nghìn tỷ VND, g = 5.13%/năm
