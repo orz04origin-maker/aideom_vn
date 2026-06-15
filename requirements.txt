@@ -1,13 +1,21 @@
+# ── AIDEOM-VN — phụ thuộc ──────────────────────────────────────────────
+# Nhóm CỐT LÕI: đủ để chạy dashboard (app/app.py) + bộ test (pytest).
+# Streamlit Cloud sẽ tự cài theo file này khi deploy.
 numpy>=1.26
 pandas>=2.0
 scipy>=1.11
 matplotlib>=3.8
 pulp>=2.7
 cvxpy>=1.4
-pymoo>=0.6
-pyomo>=6.7
-highspy>=1.7
 gymnasium>=0.29
 plotly>=5.18
-streamlit>=1.30
+streamlit>=1.49
 pytest>=8.0
+
+# ── Tùy chọn ───────────────────────────────────────────────────────────
+# Chỉ cần khi chạy LẠI 3 script nâng cao (kết quả & hình đã có sẵn trong repo):
+#   Bài 7 (NSGA-II) cần pymoo · Bài 10 (quy hoạch ngẫu nhiên) cần pyomo · highspy (HiGHS).
+# Bỏ comment 3 dòng dưới nếu muốn cài (KHÔNG cần cho dashboard):
+# pymoo>=0.6
+# pyomo>=6.7
+# highspy>=1.7

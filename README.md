@@ -17,6 +17,14 @@ python3 -m pytest tests/ -v
 streamlit run app/app.py
 ```
 
+## Deploy dashboard lên Streamlit Community Cloud
+
+1. Đẩy toàn bộ thư mục này lên một repo GitHub (repo gốc = thư mục `aideom_vn/`, tức `data/`, `src/`, `app/`, `requirements.txt` nằm ngay tầng trên cùng).
+2. Vào https://share.streamlit.io → đăng nhập bằng GitHub → **Create app** → chọn repo, nhánh `main`, **Main file path** = `app/app.py` → **Deploy**.
+3. Streamlit Cloud tự cài theo `requirements.txt` (nhóm cốt lõi) và cấp một đường link công khai dạng `https://<tên-app>.streamlit.app`.
+
+App nạp dữ liệu bằng đường dẫn tương đối theo file nguồn (`Path(__file__).parent.parent/"data"`) nên chạy đúng cả ở local lẫn trên cloud, không cần chỉnh code.
+
 ## Cấu trúc thư mục
 
 ```
